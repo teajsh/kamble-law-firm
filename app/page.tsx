@@ -12,7 +12,7 @@ export default function Home() {
     const form = event.currentTarget;
     const formData = new FormData(form);
     
-    // IMPORTANT: Get your free key from https://web3forms.com/ and paste it below
+    // Your active Web3Forms Access Key
     formData.append("access_key", "3ca8b41d-fd2b-4d8c-a51b-f1deff698acf");
 
     try {
@@ -42,23 +42,28 @@ export default function Home() {
           <div className="text-2xl font-bold tracking-tight text-blue-950">
             Kamble Law Associates
           </div>
-          <a href="#contact" className="hidden sm:inline-block bg-blue-900 text-white px-5 py-2.5 rounded hover:bg-blue-800 transition font-medium">
-            Request Consultation
-          </a>
+          <div className="flex gap-6 items-center">
+            <a href="tel:+919876543210" className="hidden md:flex items-center gap-2 text-blue-900 font-bold hover:text-blue-700 transition">
+              📞 +91 9876543210
+            </a>
+            <a href="#contact" className="hidden sm:inline-block bg-blue-900 text-white px-5 py-2.5 rounded hover:bg-blue-800 transition font-medium shadow-sm">
+              Request Consultation
+            </a>
+          </div>
         </div>
       </header>
 
       {/* 2. HERO SECTION */}
-      <section className="bg-blue-950 text-white py-24 px-6">
-        <div className="max-w-4xl mx-auto text-center">
-          <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight mb-6">
-            Dedicated Legal Representation in Wardha & Nagpur
+      <section className="bg-blue-950 text-white py-24 px-6 relative overflow-hidden">
+        <div className="max-w-4xl mx-auto text-center relative z-10">
+          <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+            Authoritative Legal Counsel & Mediation in Wardha & Nagpur
           </h1>
-          <p className="text-lg md:text-xl text-blue-100 mb-10 max-w-2xl mx-auto">
-            Providing aggressive advocacy and strategic legal counsel to protect your rights, your family, and your business.
+          <p className="text-lg md:text-xl text-blue-100 mb-10 max-w-2xl mx-auto leading-relaxed">
+            Leveraging decades of judicial experience to provide strategic legal representation, expert dispute resolution, and dedicated advocacy for your most critical matters.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="#contact" className="bg-white text-blue-950 px-8 py-3 rounded font-bold hover:bg-slate-100 transition">
+            <a href="#contact" className="bg-white text-blue-950 px-8 py-3 rounded font-bold hover:bg-slate-100 transition shadow-lg">
               Discuss Your Case
             </a>
             <a href="#practice-areas" className="border border-blue-400 text-white px-8 py-3 rounded font-bold hover:bg-blue-900 transition">
@@ -69,35 +74,52 @@ export default function Home() {
       </section>
 
       {/* 3. PROFESSIONAL HUB (ABOUT) */}
-      <section className="py-20 px-6 max-w-6xl mx-auto" id="about">
-        <div className="grid md:grid-cols-2 gap-12 items-center">
-          <div className="bg-slate-200 rounded-lg aspect-square flex items-center justify-center text-slate-400 text-lg">
-            [Insert Professional Headshot Here]
+      <section className="py-24 px-6 max-w-6xl mx-auto" id="about">
+        <div className="grid md:grid-cols-2 gap-16 items-center">
+          
+          {/* JUDGE'S PHOTO BLOCK */}
+          <div className="rounded-lg overflow-hidden shadow-2xl border-4 border-white relative">
+            <img 
+              src="/adv-kamble.jpg" 
+              alt="Adv. D. G. Kamble - Retired District Judge" 
+              className="w-full h-auto object-cover aspect-square"
+            />
           </div>
+
+          {/* BIO DETAILS */}
           <div>
-            <h2 className="text-3xl font-bold text-blue-950 mb-6">About the Principal Attorney</h2>
-            <p className="text-slate-700 leading-relaxed mb-6">
-              With decades of experience navigating complex legal systems, our principal attorney established Kamble Law Associates to bring high-caliber legal defense to the Wardha and Nagpur regions. 
+            <div className="mb-2 text-blue-600 font-bold tracking-widest uppercase text-sm">Kamble Law Associates</div>
+            <h2 className="text-3xl md:text-4xl font-bold text-blue-950 mb-1">Adv. D. G. Kamble</h2>
+            <h3 className="text-xl text-slate-500 mb-6 font-medium">(Retired District and Sessions Judge)</h3>
+            
+            <p className="text-slate-700 leading-relaxed mb-6 text-lg">
+              Adv. D. G. Kamble brings an unparalleled perspective to Kamble Law Associates. As a former judge, he offers clients invaluable insights gained from decades of presiding over complex cases on the bench.
             </p>
-            <blockquote className="border-l-4 border-blue-900 pl-4 italic text-slate-600 mb-6 bg-slate-100 py-3 pr-3 rounded-r">
-              "I believe in transparent communication and relentless representation. When you hire this firm, you get an advocate who treats your case with the gravity it deserves."
+            <p className="text-slate-700 leading-relaxed mb-6 text-lg">
+              Holding B.Com and LL.B. degrees, and serving as a formally <strong>Trained Mediator</strong>, Adv. Kamble specializes in resolving disputes with unmatched authority, precision, and fairness—whether inside the courtroom or at the negotiation table.
+            </p>
+            
+            <blockquote className="border-l-4 border-blue-900 pl-6 italic text-slate-700 mb-8 bg-slate-100 py-4 pr-4 rounded-r shadow-inner text-lg">
+              "Having served on the bench for years, I understand exactly how the system evaluates evidence and arguments. My goal is to use that judicial experience to provide highly strategic, transparent, and effective legal counsel to every client."
             </blockquote>
-            <ul className="space-y-2 text-slate-700 font-medium">
-              <li>✓ Admitted to the Bar</li>
-              <li>✓ Extensive Courtroom Experience</li>
-              <li>✓ Personalized Legal Strategies</li>
-            </ul>
+            
+            <div className="bg-blue-50 p-6 rounded-lg border border-blue-100">
+              <ul className="space-y-3 text-blue-950 font-semibold text-lg">
+                <li className="flex items-center gap-3"><span className="text-blue-600 text-xl">✓</span> Retired District & Sessions Judge</li>
+                <li className="flex items-center gap-3"><span className="text-blue-600 text-xl">✓</span> Trained & Certified Mediator</li>
+                <li className="flex items-center gap-3"><span className="text-blue-600 text-xl">✓</span> B.Com, LL.B. Credentials</li>
+              </ul>
+            </div>
           </div>
         </div>
       </section>
 
       {/* 4. PRACTICE AREAS (SERVICES) */}
-      <section className="bg-white py-20 px-6 border-y border-slate-200" id="practice-areas">
+      <section className="bg-slate-100 py-24 px-6 border-y border-slate-200" id="practice-areas">
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-bold text-center text-blue-950 mb-12">Areas of Practice</h2>
           <div className="grid md:grid-cols-3 gap-8">
-            {/* Practice Area 1 */}
-            <div className="border border-slate-200 p-8 rounded-lg hover:shadow-lg transition bg-slate-50">
+            <div className="border border-slate-200 p-8 rounded-lg hover:shadow-lg transition bg-white">
               <h3 className="text-xl font-bold text-blue-900 mb-3">Civil Litigation</h3>
               <p className="text-slate-600 mb-4">Resolving contract disputes, property disagreements, and civil wrongs with strategic litigation.</p>
               <ul className="text-sm text-slate-500 space-y-1">
@@ -106,18 +128,16 @@ export default function Home() {
                 <li>• Injunctions</li>
               </ul>
             </div>
-            {/* Practice Area 2 */}
-            <div className="border border-slate-200 p-8 rounded-lg hover:shadow-lg transition bg-slate-50">
-              <h3 className="text-xl font-bold text-blue-900 mb-3">Family Law</h3>
-              <p className="text-slate-600 mb-4">Navigating sensitive domestic matters with discretion, compassion, and legal precision.</p>
+            <div className="border border-slate-200 p-8 rounded-lg hover:shadow-lg transition bg-white">
+              <h3 className="text-xl font-bold text-blue-900 mb-3">Mediation & Dispute Resolution</h3>
+              <p className="text-slate-600 mb-4">Utilizing certified mediation techniques to settle complex disputes out of court efficiently.</p>
               <ul className="text-sm text-slate-500 space-y-1">
-                <li>• Divorce & Separation</li>
-                <li>• Child Custody</li>
-                <li>• Alimony Claims</li>
+                <li>• Arbitration</li>
+                <li>• Out-of-Court Settlements</li>
+                <li>• Corporate Negotiations</li>
               </ul>
             </div>
-            {/* Practice Area 3 */}
-            <div className="border border-slate-200 p-8 rounded-lg hover:shadow-lg transition bg-slate-50">
+            <div className="border border-slate-200 p-8 rounded-lg hover:shadow-lg transition bg-white">
               <h3 className="text-xl font-bold text-blue-900 mb-3">Corporate & Real Estate</h3>
               <p className="text-slate-600 mb-4">Advising businesses and individuals on compliance, transactions, and real estate acquisitions.</p>
               <ul className="text-sm text-slate-500 space-y-1">
@@ -130,52 +150,90 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 5. SOCIAL PROOF (TESTIMONIALS) */}
-      <section className="py-20 px-6 max-w-4xl mx-auto text-center">
-        <h2 className="text-3xl font-bold text-blue-950 mb-10">Client Success & Trust</h2>
-        <div className="bg-blue-50 p-8 rounded-xl border border-blue-100">
-          <p className="text-lg text-slate-700 italic mb-6">
-            "Mr. Kamble provided exceptional guidance during a highly stressful property dispute in Nagpur. His knowledge of the local courts and clear communication gave our family peace of mind. Highly recommended."
-          </p>
-          <div className="font-bold text-blue-900">- S. Deshmukh</div>
-          <div className="text-sm text-slate-500 mt-4 text-left border-t border-blue-200 pt-4">
-            *Disclaimer: Prior results do not guarantee a similar outcome.
-          </div>
-        </div>
-      </section>
-
-      {/* 6. STREAMLINED CLIENT INTAKE (CONTACT) */}
-      <section className="bg-slate-900 text-slate-300 py-20 px-6" id="contact">
-        <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-12">
+      {/* 5. CONTACT & LOCATION (NEW) */}
+      <section className="bg-slate-900 text-slate-300 py-24 px-6" id="contact">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16">
+          
+          {/* Contact Details & Address */}
           <div>
-            <h2 className="text-3xl font-bold text-white mb-6">Request a Consultation</h2>
-            <p className="mb-6">Please use this secure form to briefly describe your legal issue. Our office will contact you to schedule a formal consultation.</p>
-            <div className="space-y-4">
-              <p><strong>Office Locations:</strong> Wardha & Nagpur</p>
-              <p><strong>Hours:</strong> Mon - Fri, 9:00 AM - 6:00 PM</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">Contact & Location</h2>
+            <p className="mb-10 text-slate-400 text-lg">Please use the secure form to briefly describe your legal issue, or contact our office directly to schedule a formal consultation.</p>
+            
+            <div className="space-y-8">
+              {/* Phone Section */}
+              <div className="flex items-start gap-4">
+                <div className="bg-blue-800/50 p-3 rounded-lg text-blue-400">
+                  📞
+                </div>
+                <div>
+                  <h3 className="text-lg font-bold text-white mb-1">Direct Phone</h3>
+                  <a href="tel:+910000000000" className="text-lg text-blue-400 hover:text-blue-300 transition font-medium block">
+                    +91 9876543210
+                  </a>
+                </div>
+              </div>
+
+              {/* Address Section */}
+              <div className="flex items-start gap-4">
+                <div className="bg-blue-800/50 p-3 rounded-lg text-blue-400">
+                  📍
+                </div>
+                <div>
+                  <h3 className="text-lg font-bold text-white mb-2">Office Address</h3>
+                  <p className="text-slate-300 leading-relaxed mb-3">
+                    <strong>Kamble Law Associates</strong><br/>
+                    Legal Services<br/>
+                    Snehalnagar, Nalwadi Park<br/>
+                    Wardha - Sevagram Rd, near Snehal Nagar Road<br/>
+                    Snehalnagar, Nalwadi, Chichala<br/>
+                    Maharashtra 442001
+                  </p>
+                  <a 
+                    href="https://www.google.com/maps/search/?api=1&query=Kamble+law+associates+Snehalnagar+Nalwadi+Wardha+Maharashtra+442001" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center text-sm font-bold text-blue-400 hover:text-blue-300 transition"
+                  >
+                    Open in Google Maps →
+                  </a>
+                </div>
+              </div>
+
+              {/* Hours */}
+              <div className="flex items-start gap-4">
+                <div className="bg-blue-800/50 p-3 rounded-lg text-blue-400">
+                  🕒
+                </div>
+                <div>
+                  <h3 className="text-lg font-bold text-white mb-1">Business Hours</h3>
+                  <p className="text-slate-300">Mon - Fri: 9:00 AM - 6:00 PM</p>
+                  <p className="text-slate-300">Sat - Sun: Closed (By Appointment Only)</p>
+                </div>
+              </div>
             </div>
           </div>
           
           {/* Web3Forms Integration */}
-          <div className="bg-white p-6 rounded-lg shadow-xl text-slate-900">
-            <form onSubmit={handleSubmit} className="flex flex-col gap-4">
+          <div className="bg-white p-8 rounded-xl shadow-2xl text-slate-900 border border-slate-100">
+            <h3 className="text-2xl font-bold text-blue-950 mb-6">Request a Consultation</h3>
+            <form onSubmit={handleSubmit} className="flex flex-col gap-5">
               <div>
-                <label htmlFor="name" className="block text-sm font-medium mb-1">Full Name</label>
-                <input type="text" id="name" name="name" required className="w-full border border-slate-300 p-2.5 rounded focus:ring-2 focus:ring-blue-900 outline-none" />
+                <label htmlFor="name" className="block text-sm font-bold text-slate-700 mb-1">Full Name</label>
+                <input type="text" id="name" name="name" required className="w-full border border-slate-300 p-3 rounded-md focus:ring-2 focus:ring-blue-900 outline-none bg-slate-50" />
               </div>
               <div>
-                <label htmlFor="phone" className="block text-sm font-medium mb-1">Phone Number</label>
-                <input type="tel" id="phone" name="phone" required className="w-full border border-slate-300 p-2.5 rounded focus:ring-2 focus:ring-blue-900 outline-none" />
+                <label htmlFor="phone" className="block text-sm font-bold text-slate-700 mb-1">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required className="w-full border border-slate-300 p-3 rounded-md focus:ring-2 focus:ring-blue-900 outline-none bg-slate-50" />
               </div>
               <div>
-                <label htmlFor="message" className="block text-sm font-medium mb-1">Brief Description of Legal Issue</label>
-                <textarea id="message" name="message" rows={4} required className="w-full border border-slate-300 p-2.5 rounded focus:ring-2 focus:ring-blue-900 outline-none"></textarea>
+                <label htmlFor="message" className="block text-sm font-bold text-slate-700 mb-1">Brief Description of Legal Issue</label>
+                <textarea id="message" name="message" rows={4} required className="w-full border border-slate-300 p-3 rounded-md focus:ring-2 focus:ring-blue-900 outline-none bg-slate-50"></textarea>
               </div>
-              <button type="submit" className="bg-blue-900 text-white font-bold py-3 rounded hover:bg-blue-800 transition">
+              <button type="submit" className="bg-blue-900 text-white font-bold py-4 rounded-md hover:bg-blue-800 transition shadow-md mt-2 text-lg">
                 Submit Inquiry
               </button>
               {formStatus && (
-                <div className="mt-4 p-3 rounded bg-blue-50 text-blue-900 font-medium text-center border border-blue-200">
+                <div className="mt-4 p-4 rounded-md bg-blue-50 text-blue-900 font-bold text-center border border-blue-200">
                   {formStatus}
                 </div>
               )}
